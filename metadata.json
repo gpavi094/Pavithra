@@ -1,0 +1,5 @@
+{
+  "name": "Molecule Maker",
+  "description": "A puzzle game where you build molecules like Water, CO2, and Methane by connecting atoms. Features AI-powered hints and chemical facts.",
+  "requestFramePermissions": []
+}
